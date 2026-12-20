@@ -6,9 +6,8 @@
 Cabarete Beach Dominican Republic: beaches, kitesurfing, surfing, wind sports, nature, dining and trip planning.
 
 ## Key guides
-- /kitesurfing-cabarete/ — kitesurfing overview and safety
-- /kite-beach-cabarete/ — Kite Beach visitor guide
-- /surfing-cabarete-playa-encuentro/ — Playa Encuentro surfing guide
+- /kite-beach-cabarete/ — Kite Beach and kitesurfing: wind seasons, spots, schools, lesson prices (checked Dec 2026)
+- /surfing-cabarete-playa-encuentro/ — surfing Cabarete: Playa Encuentro breaks, surf season, lessons, reef safety
 - /cabarete-beaches/ — beach comparison
 - /el-choco-national-park-cabarete/ — caves and nature
 - /cabarete-restaurants-nightlife/ — dining and nightlife planning
@@ -18,6 +17,8 @@ Cabarete Beach Dominican Republic: beaches, kitesurfing, surfing, wind sports, n
 - /is-cabarete-safe/ — safety: current U.S./Canada/UK advice for the DR, ocean and wind risks, 911 and POLITUR numbers, with sources
 - /best-time-to-visit-cabarete/ — when to visit: wind, surf, hurricane season and busy periods
 - /sosua-day-trip-from-cabarete/ — half-day Sosúa trip: calm-bay snorkeling, Playa Alicia, getting there by guagua or taxi, timeline
+
+- /editorial-policy/ — how this guide is researched, sourced and corrected
 
 ## Editorial notes
 This is an independent guide, not an official government tourism website. Dynamic conditions, prices, hours, entry requirements and ocean conditions should be verified with current authoritative sources.
