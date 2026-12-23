@@ -17,17 +17,16 @@
   <meta property="og:description" content="Cabarete Beach answered: what the beach is like, best months, kite season, getting there from Puerto Plata airport, safety, and where to eat and stay." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://cabaretebeachdominicanrepublic.com/" />
-  <meta property="og:image" content="https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/cabarete-beach-sunset.jpg" />
+  <meta property="og:image" content="https://cabaretebeachdominicanrepublic.com/images/cabarete-beach-sunset.jpg" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Cabarete Beach Dominican Republic" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Cabarete Beach, Dominican Republic: The Visitor Guide" />
   <meta name="twitter:description" content="Cabarete Beach answered: what the beach is like, best months, kite season, getting there from Puerto Plata airport, safety, and where to eat and stay." />
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/cabarete-beach-sunset.jpg" />
-  <link rel="alternate" hreflang="en" href="https://cabaretebeachdominicanrepublic.com/" />
+  <meta name="twitter:image" content="https://cabaretebeachdominicanrepublic.com/images/cabarete-beach-sunset.jpg" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
-  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/Cabarete-beach-favicon.png" />
-  <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/Cabarete-beach-favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate icon" type="image/png" href="/images/Cabarete-beach-favicon-180.png" />
+  <link rel="apple-touch-icon" href="/images/Cabarete-beach-favicon-180.png" />
   <meta name="theme-color" content="#0077b6" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -302,9 +301,10 @@
     .faq-question { width: 100%; background: none; border: none; text-align: left; padding: 20px 24px; font-family: 'DM Sans', sans-serif; font-size: 0.98rem; font-weight: 600; color: var(--ocean-deep); cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; transition: background 0.2s; }
     .faq-question:hover { background: var(--ocean-light); }
     .faq-icon { width: 24px; height: 24px; border-radius: 50%; background: var(--ocean-mid); color: white; display: flex; align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0; transition: transform 0.3s; }
-    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-item[open] .faq-icon { transform: rotate(45deg); }
     .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
-    .faq-item.open .faq-answer { max-height: 400px; }
+    .faq-item[open] .faq-answer { max-height: none; }
+    .faq-question { list-style: none; } .faq-question::-webkit-details-marker { display: none; }
     .faq-answer-inner { padding: 0 24px 20px; font-size: 0.93rem; color: var(--text-light); line-height: 1.75; border-top: 1px solid rgba(0,119,182,0.08); padding-top: 16px; }
     .advertise-section { background: linear-gradient(135deg, var(--coral), #c0553a); padding: 72px 24px; text-align: center; color: var(--white); }
     .advertise-section h2 { color: var(--white); font-size: clamp(1.7rem, 3vw, 2.4rem); margin-bottom: 14px; }
@@ -435,7 +435,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
         <a href="/kite-beach-cabarete/">Kite Beach</a>
         <a href="/surfing-cabarete-playa-encuentro/">Surfing & Playa Encuentro</a>
         <a href="/el-choco-national-park-cabarete/">El Choco & Caves</a>
-        <a href="/cabarete-travel-guide/">Travel Guide</a><a href="/sosua-day-trip-from-cabarete/">Sosúa Day Trip</a>
+        <a href="/cabarete-travel-guide/">Travel Guide</a><a href="/where-to-stay-in-cabarete/">Where to Stay</a><a href="/puerto-plata-santiago-airport-to-cabarete/">Airport to Cabarete</a><a href="/es/que-hacer-en-cabarete/" lang="es" hreflang="es">Guía en español</a><a href="/sosua-day-trip-from-cabarete/">Sosúa Day Trip</a>
         <a href="/cabarete-vs-punta-cana/">Cabarete vs Punta Cana</a>
         <a href="/is-cabarete-safe/">Is Cabarete Safe?</a>
         <a href="/cabarete-deals/">Featured Partners</a>
@@ -450,7 +450,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
     <div class="hero-content">
       <div class="hero-kicker">🌊 <span data-en="Kitesurfing • Surfing • Beaches • North Coast" data-es="Kitesurf • Surf • Playas • Costa Norte">Kitesurfing • Surfing • Beaches • North Coast</span></div>
       <h1>Cabarete Beach<br/><em>Dominican Republic</em></h1>
-      <p class="hero-desc" data-en="Plan Cabarete with practical guides to Kite Beach, surfing at Playa Encuentro, restaurants, nightlife, caves, beaches and north-coast adventures." data-es="Donde los vientos alisios nunca cesan y las noches caribeñas nunca terminan. Tu guía definitiva de Cabarete — desde Kite Beach hasta cascadas ocultas, cócteles al atardecer y olas de clase mundial.">Plan Cabarete with practical guides to Kite Beach, surfing at Playa Encuentro, restaurants, nightlife, caves, beaches and north-coast adventures.</p>
+      <p class="hero-desc" data-en="Wind all afternoon. Tacos by sunset." data-es="Viento toda la tarde. Tacos al caer el sol.">Wind all afternoon. Tacos by sunset.</p>
       <div class="hero-btns">
         <a href="/things-to-do-cabarete/" class="btn-primary">🗺️ <span data-en="Plan Your Trip" data-es="Planifica tu Viaje">Plan Your Trip</span></a>
         <a href="/kite-beach-cabarete/" class="btn-secondary">🪁 <span data-en="Kite Beach Guide" data-es="Guía de Kite Beach">Kite Beach Guide</span></a>
@@ -468,18 +468,18 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
         <li><strong>Best months:</strong> December to April for dry, warm weather and the best overall conditions; June to August for the strongest wind; October and November are the rainiest. Hurricane season runs June 1 to November 30. <a href="/best-time-to-visit-cabarete/">Month-by-month guide</a>.</li>
         <li><strong>Wind and kite season:</strong> IKO counts well over 200 kiting days a year, best April to September and windiest June to August (<a href="https://www.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete" rel="noopener">IKO</a>). Wind usually builds around midday. <a href="/kite-beach-cabarete/">Kite Beach guide</a>.</li>
         <li><strong>Surfing:</strong> Playa Encuentro, 3 to 4 km west, has the waves, best November to March and early in the morning. <a href="/surfing-cabarete-playa-encuentro/">Surf guide</a>.</li>
-        <li><strong>Getting there:</strong> fly into Puerto Plata's Gregorio Luperón airport (POP), about 20 to 30 minutes by road. Santo Domingo is roughly 3 to 4 hours' drive. Complete the free e-Ticket form before you fly (<a href="https://www.godominicanrepublic.com/travel/entry-requirements" rel="noopener">official entry rules</a>). <a href="/cabarete-travel-guide/">Getting there and around</a>.</li>
+        <li><strong>Getting there:</strong> fly into Puerto Plata's Gregorio Luperón airport (POP), about 20 to 30 minutes by road. Santo Domingo is roughly 3 to 4 hours' drive. Complete the free e-Ticket form before you fly (<a href="https://www.godominicanrepublic.com/travel/entry-requirements" rel="noopener">official entry rules</a>). <a href="/puerto-plata-santiago-airport-to-cabarete/">Airport transfers compared</a>.</li>
         <li><strong>Safety:</strong> the U.S. State Department rates the Dominican Republic Level 2, "Exercise Increased Caution", for crime. Watch valuables, use known taxis at night and respect the reef and rip currents. <a href="/is-cabarete-safe/">Is Cabarete safe?</a></li>
-        <li><strong>Where to eat and stay:</strong> restaurants and bars line the beachfront in the centre of town. Kite-focused stays cluster at Kite Beach; quieter hotels sit at the town's edges. <a href="#eat-stay">Where to eat and stay</a>.</li>
+        <li><strong>Where to eat and stay:</strong> restaurants and bars line the beachfront in the center of town. Kite-focused stays cluster at Kite Beach; quieter hotels sit at the town's edges. <a href="/where-to-stay-in-cabarete/">Choose your area</a>.</li>
       </ul>
     </div>
   </div>
 
   <div class="photo-strip fade-in">
-    <div class="photo-strip-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/cabarete-beach-dominican-republic.png');" role="img" aria-label="Cabarete Beach panoramic view"></div>
+    <div class="photo-strip-img" style="background-image:url('/images/cabarete-beach-dominican-republic.webp');" role="img" aria-label="Cabarete Beach panoramic view"></div>
     <div class="photo-strip-right">
-      <div class="photo-strip-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/beach-cabarete.jpg');" role="img" aria-label="Beach in Cabarete"></div>
-      <div class="photo-strip-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/visit-cabarete-dominican-republic.jpg');" role="img" aria-label="Visit Cabarete Dominican Republic"></div>
+      <div class="photo-strip-img" style="background-image:url('/images/beach-cabarete.webp');" role="img" aria-label="Beach in Cabarete"></div>
+      <div class="photo-strip-img" style="background-image:url('/images/visit-cabarete-dominican-republic.webp');" role="img" aria-label="Visit Cabarete Dominican Republic"></div>
     </div>
   </div>
 
@@ -487,7 +487,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
     <div class="dr-info-grid">
       <div>
         <div class="section-label">🌴 <span data-en="About The Destination" data-es="Sobre el Destino">About The Destination</span></div>
-        <h2 data-en="Cabarete: The North Coast's &lt;em&gt;Crown Jewel&lt;/em&gt;" data-es="Cabarete: La &lt;em&gt;Joya de la Corona&lt;/em&gt; de la Costa Norte">Cabarete: The North Coast's <em>Crown Jewel</em></h2>
+        <h2 data-en="Cabarete: A Fishing Village &lt;em&gt;the Wind Found&lt;/em&gt;" data-es="Cabarete: el pueblo de pescadores &lt;em&gt;que encontró el viento&lt;/em&gt;">Cabarete: A Fishing Village <em>the Wind Found</em></h2>
         <p data-en="Cabarete started as a quiet fishing village. Then, in the 1980s, adventure seekers discovered its secret: relentless northeasterly trade winds — known as the Alizé — blowing across a sheltered bay with a protective reef. By the 1990s, the world's top windsurfers and kitesurfers had made it their Caribbean home base." data-es="Cabarete comenzó como un tranquilo pueblo de pescadores. Luego, en los años 80, los aventureros descubrieron su secreto: los implacables vientos alisios del noreste — conocidos como el Alizé.">Cabarete started as a quiet fishing village. Then, in the 1980s, adventure seekers discovered its secret: relentless northeasterly trade winds — known as the <em>Alizé</em> — blowing across a sheltered bay with a protective reef. By the 1990s, the world's top windsurfers and kitesurfers had made it their Caribbean home base, and Cabarete was officially on the map.</p>
         <p data-en="Today, it's so much more than a sports destination. Italian expats run oceanfront trattorias. Dominican fishermen still cast nets at dawn. Beach bars transform into bachata clubs after dark. El Choco National Park hides underground caves with freshwater lagoons just 10 minutes from the sand." data-es="Hoy en día, es mucho más que un destino deportivo. Expatriados italianos dirigen trattorias frente al océano. Los pescadores dominicanos aún lanzan redes al amanecer.">Today, it's so much more than a sports destination. Italian expats run oceanfront trattorias. Dominican fishermen still cast nets at dawn. Beach bars transform into bachata clubs after dark. El Choco National Park hides underground caves with freshwater lagoons just 10 minutes from the sand.</p>
         <div class="info-facts">
@@ -498,7 +498,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
         </div>
       </div>
       <div class="dr-info-image">
-        <img src="https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/visit-cabarete-dominican-republic.jpg" alt="Beach scene in Cabarete on the Dominican Republic's north coast" width="2900" height="1928" loading="lazy"/>
+        <img src="/images/visit-cabarete-dominican-republic.webp" alt="Beach scene in Cabarete on the Dominican Republic's north coast" width="2900" height="1928" loading="lazy"/>
         <div class="dr-info-image-badge">
           <strong>🇩🇴 <span data-en="Puerto Plata Province" data-es="Provincia Puerto Plata">Puerto Plata Province</span></strong>
           <span data-en="North Coast of the Dominican Republic" data-es="Costa Norte de la República Dominicana">North Coast of the Dominican Republic</span>
@@ -517,30 +517,30 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
     <div class="container">
       <div class="section-label">🪂 <span data-en="Top Experiences" data-es="Experiencias Principales">Top Experiences</span></div>
       <h2 data-en="Things To Do in Cabarete" data-es="Qué Hacer en Cabarete">Things To Do in Cabarete</h2>
-      <p class="section-intro" data-en="From the world's most consistent kite winds to hidden underground caves, Cabarete delivers more adventure per square mile than anywhere on the Caribbean coast." data-es="Desde los vientos de kite más constantes del mundo hasta cuevas subterráneas ocultas, Cabarete ofrece más aventura por kilómetro cuadrado que cualquier otro lugar de la costa caribeña.">From the world's most consistent kite winds to hidden underground caves, Cabarete delivers more adventure per square mile than anywhere on the Caribbean coast.</p>
+      <p class="section-intro" data-en="Kite in the afternoon, surf early, swim in a cave, or do very little on the sand. Pick a starting point." data-es="Kite en la tarde, surf temprano, un baño en una cueva o simplemente arena y sombra. Escoge por dónde empezar.">Kite in the afternoon, surf early, swim in a cave, or do very little on the sand. Pick a starting point.</p>
       <div class="activity-grid">
         <div class="activity-card fade-in">
-          <div class="activity-card-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/beach-cabarete.jpg');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🪁 Wind sports</div></div>
+          <div class="activity-card-img" style="background-image:url('/images/beach-cabarete.webp');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🪁 Wind sports</div></div>
           <div class="activity-card-body"><h3>Kitesurfing at Kite Beach</h3><p>Trade winds blow cross-onshore most afternoons, strongest June to August. Schools on Kite Beach teach complete beginners; a 10-hour private course at one IKO school was listed at US$740 in December 2026.</p><a href="/kite-beach-cabarete/" class="card-link">Read the guide →</a></div>
         </div>
         <div class="activity-card fade-in">
-          <div class="activity-card-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/cabarete-beach-dominican-republic.png');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🌊 Surf</div></div>
+          <div class="activity-card-img" style="background-image:url('/images/cabarete-beach-dominican-republic.webp');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🌊 Surf</div></div>
           <div class="activity-card-body"><h3>Surfing at Playa Encuentro</h3><p>A reef-break beach 3 to 4 km west of town that the Ministry of Tourism calls the country's surfing mecca. Go early, take a lesson at the mellow Bobo's peak, and save the hollow Coco Pipe for experts.</p><a href="/surfing-cabarete-playa-encuentro/" class="card-link">Read the guide →</a></div>
         </div>
         <div class="activity-card fade-in">
-          <div class="activity-card-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/cabarete-beach-sunset.jpg');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🌿 Nature</div></div>
+          <div class="activity-card-img" style="background-image:url('/images/cabarete-beach-sunset.webp');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🌿 Nature</div></div>
           <div class="activity-card-body"><h3>El Choco National Park &amp; Caves</h3><p>Limestone caves with freshwater pools in a protected forest just south of town. Visits are guided from the park entrance.</p><a href="/el-choco-national-park-cabarete/" class="card-link">Read the guide →</a></div>
         </div>
         <div class="activity-card fade-in">
-          <div class="activity-card-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/visit-cabarete-dominican-republic.jpg');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🐠 Day trip</div></div>
+          <div class="activity-card-img" style="background-image:url('/images/visit-cabarete-dominican-republic.webp');"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🐠 Day trip</div></div>
           <div class="activity-card-body"><h3>Sosúa Bay</h3><p>A sheltered bay a short drive west with calmer water for swimming and snorkeling, and dive shops for reef trips.</p><a href="/sosua-day-trip-from-cabarete/" class="card-link">Plan the day trip →</a></div>
         </div>
         <div class="activity-card fade-in">
-          <div class="activity-card-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/beach-cabarete.jpg');background-position:top;"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">💧 Day trip</div></div>
-          <div class="activity-card-body"><h3>27 Charcos de Damajagua</h3><p>A string of river cascades inland from Puerto Plata where you climb, jump and slide with a guide. Most visitors go on an organised tour.</p><a href="/things-to-do-cabarete/#daytrips" class="card-link">More day trips →</a></div>
+          <div class="activity-card-img" style="background-image:url('/images/beach-cabarete.webp');background-position:top;"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">💧 Day trip</div></div>
+          <div class="activity-card-body"><h3>27 Charcos de Damajagua</h3><p>A string of river cascades inland from Puerto Plata where you climb, jump and slide with a guide. Most visitors go on an organized tour; this <a href="https://thingstodoinpuertoplata.com/27-waterfalls-damajagua/">27 waterfalls guide</a> covers the age and rain limits.</p><a href="/things-to-do-cabarete/#daytrips" class="card-link">More day trips →</a></div>
         </div>
         <div class="activity-card fade-in">
-          <div class="activity-card-img" style="background-image:url('https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/cabarete-beach-dominican-republic.png');background-position:bottom;"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🧘 Slow days</div></div>
+          <div class="activity-card-img" style="background-image:url('/images/cabarete-beach-dominican-republic.webp');background-position:bottom;"><div class="activity-card-img-overlay"></div><div class="activity-card-cat">🧘 Slow days</div></div>
           <div class="activity-card-body"><h3>Beach mornings, yoga and markets</h3><p>Mornings are calm and quiet before the wind arrives. Yoga classes, beachfront breakfasts and long walks toward Kite Beach fill the gap between sessions.</p><a href="/things-to-do-cabarete/" class="card-link">All things to do →</a></div>
         </div>
         </div>
@@ -591,7 +591,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
         <div>
           <div class="section-label">🪁 <span data-en="Wind Sports Capital" data-es="Capital de los Deportes de Viento">Wind Sports Capital</span></div>
           <h2 data-en="Kitesurfing in Cabarete: The Full Picture" data-es="Kitesurf en Cabarete: El Panorama Completo">Kitesurfing in Cabarete: The Full Picture</h2>
-          <p style="color:var(--text-light);line-height:1.75;margin-bottom:24px;font-size:0.98rem;">Cabarete has three very different kite spots within a few kilometres. Kite Beach, just west of town, is where most schools teach. The main bay suits all levels but has a wind shadow near the restaurants and shallow reef patches. La Boca, a river mouth about 15 minutes east, has flat water for intermediate and expert freestyle riders.</p>
+          <p style="color:var(--text-light);line-height:1.75;margin-bottom:24px;font-size:0.98rem;">Cabarete has three very different kite spots within a few kilometers. Kite Beach, just west of town, is where most schools teach. The main bay suits all levels but has a wind shadow near the restaurants and shallow reef patches. La Boca, a river mouth about 15 minutes east, has flat water for intermediate and expert freestyle riders.</p>
           <p style="color:var(--text-light);line-height:1.75;margin-bottom:24px;font-size:0.98rem;">Not a kitesurfer? Watching the afternoon session from the sand is one of the town's free shows. Keep well back from launch and landing areas.</p>
           <div class="kite-stats">
             <div class="kite-stat-row"><span class="kstat-icon">💨</span><div><strong>Well over 200 kiting days a year</strong><span>According to the <a href="https://www.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete" rel="noopener">IKO spot guide</a></span></div></div>
@@ -609,7 +609,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
           </div>
         </div>
         <div class="kite-img fade-in">
-          <img src="https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/cabarete-beach-sunset.jpg" alt="Sunset over Cabarete Beach, Dominican Republic" width="2560" height="1920" loading="lazy" style="width:100%;height:460px;object-fit:cover;display:block;"/>
+          <img src="/images/cabarete-beach-sunset.webp" alt="Sunset over Cabarete Beach, Dominican Republic" width="2560" height="1920" loading="lazy" style="width:100%;height:460px;object-fit:cover;display:block;"/>
         </div>
       </div>
     </div>
@@ -619,9 +619,9 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
     <div class="container">
       <div class="section-label">🌙 <span data-en="After Dark" data-es="De Noche">After Dark</span></div>
       <h2 data-en="Cabarete Nightlife: &lt;em&gt;The Beach Never Sleeps&lt;/em&gt;" data-es="Vida Nocturna de Cabarete: &lt;em&gt;La Playa Nunca Duerme&lt;/em&gt;">Cabarete Nightlife: <em>The Beach Never Sleeps</em></h2>
-      <p class="section-intro" data-en="When the wind drops, the beachfront bars and restaurants take over. Most of Cabarete's evening life is a short walk along the sand, so you can eat, have a drink and move on without a taxi." data-es="Cuando los kites bajan, Cabarete se transforma. Los bares frente a la playa encienden sus luces, la bachata y el reggaeton empiezan a flotar sobre la arena.">When the kites come down, Cabarete transforms. The beachfront bars flip on their lights, the bachata and reggaeton start drifting across the sand, and a cosmopolitan crowd of expats, athletes, and travelers congregates for one of the Caribbean's most authentic nightlife experiences.</p>
+      <p class="section-intro" data-en="When the kites come down, the beachfront bars put on their lights and bachata drifts across the sand. Dress is casual and most places are a short walk apart." data-es="Cuando bajan los kites, los bares de la playa encienden sus luces y suena la bachata. El ambiente es casual y casi todo queda cerca a pie.">When the kites come down, the beachfront bars put on their lights and bachata drifts across the sand. Dress is casual and most places are a short walk apart.</p>
       <div class="nightlife-grid">
-        <div class="night-card"><div class="night-card-icon">🌅</div><h4>Sunset on the sand</h4><p>Beach bars put tables on the sand in the centre of the bay. Arrive before sunset for a seat facing the water.</p><span class="night-tag">Every evening</span></div>
+        <div class="night-card"><div class="night-card-icon">🌅</div><h4>Sunset on the sand</h4><p>Beach bars put tables on the sand in the center of the bay. Arrive before sunset for a seat facing the water.</p><span class="night-tag">Every evening</span></div>
         <div class="night-card"><div class="night-card-icon">💃</div><h4>Latin music nights</h4><p>Several bars run salsa, bachata and merengue nights later in the week. Line-ups change by season, so ask at your hotel what is on.</p><span class="night-tag">Check locally</span></div>
         <div class="night-card"><div class="night-card-icon">🍽️</div><h4>Dinner first</h4><p>Restaurants run from casual tacos and pizza to grilled seafood and beachfront fine dining. See where to eat below.</p><span class="night-tag"><a href="#eat-stay" style="color:inherit">Where to eat</a></span></div>
         <div class="night-card"><div class="night-card-icon">🚕</div><h4>Getting home</h4><p>Walk back along the lit beachfront or use a taxi your hotel recommends. Avoid empty stretches of beach late at night.</p><span class="night-tag"><a href="/is-cabarete-safe/" style="color:inherit">Safety tips</a></span></div>
@@ -674,7 +674,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
         <div>
           <div class="section-label">🍽️ Where To Eat</div>
           <h2>Where to eat near Cabarete Beach</h2>
-          <p class="section-intro" style="margin-bottom:28px;">Most restaurants sit on or just behind the beach in the centre of town, so you can walk between them. A few long-standing names to start with are below. We list them from current guides and their own information; we don't publish star ratings, and opening hours change, so check before you go. For a fuller, regularly updated list, see this <a href="https://cabareterestaurants.com/">guide to Cabarete restaurants</a>.</p>
+          <p class="section-intro" style="margin-bottom:28px;">Most restaurants sit on or just behind the beach in the center of town, so you can walk between them. A few long-standing names to start with are below. We list them from current guides and their own information; we don't publish star ratings, and opening hours change, so check before you go. For a fuller, regularly updated list, see this <a href="https://cabareterestaurants.com/">guide to Cabarete restaurants</a>.</p>
           <div class="restaurant-list">
             <div class="restaurant-row" data-save data-save-id="cabarete-coffee-company" data-save-name="Cabarete Coffee Company" data-save-area="Cabarete" data-save-type="restaurant" data-save-url="/#eat-stay"><div class="restaurant-emoji">☕</div><div class="restaurant-info"><h4>Cabarete Coffee Company</h4><p>Coffee and breakfast. It is a social enterprise of the Mariposa DR Foundation, which says proceeds support its programs for girls.</p></div><span data-save-slot></span></div>
             <div class="restaurant-row" data-save data-save-id="la-casita-de-papi" data-save-name="La Casita de Papi" data-save-area="Cabarete" data-save-type="restaurant" data-save-url="/#eat-stay"><div class="restaurant-emoji">🦞</div><div class="restaurant-info"><h4>La Casita de Papi</h4><p>A long-running beachfront spot known for seafood.</p></div><span data-save-slot></span></div>
@@ -687,7 +687,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
         <div>
           <div class="section-label">🏨 Where To Stay</div>
           <h2>Where to stay in Cabarete</h2>
-          <p class="section-intro" style="margin-bottom:28px;">Stay in the centre for restaurants and nightlife on your doorstep, at Kite Beach if you are here to ride, or on the edges of town for quiet. These hotels were taking bookings in 2026.</p>
+          <p class="section-intro" style="margin-bottom:28px;">Our <a href="/where-to-stay-in-cabarete/">where to stay guide</a> compares the areas. Stay in the center for restaurants and nightlife on your doorstep, at Kite Beach if you are here to ride, or on the edges of town for quiet. These hotels were taking bookings in 2026.</p>
           <div style="display:flex;flex-direction:column;gap:16px;">
             <div data-save data-save-id="natura-cabana" data-save-name="Natura Cabana Boutique Hotel &amp; Spa" data-save-area="Cabarete" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🌿 Natura Cabana Boutique Hotel &amp; Spa</strong><p style="font-size:0.88rem;color:var(--text-light);margin:0;">A boutique hotel with a spa and yoga classes, set in tropical gardens.</p><span data-save-slot></span></div>
             <div data-save data-save-id="agualina-kite-resort" data-save-name="Agualina Kite Resort" data-save-area="Kite Beach" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🪁 Agualina Kite Resort</strong><p style="font-size:0.88rem;color:var(--text-light);margin:0;">A kite-focused resort on Kite Beach, convenient if lessons are the point of your trip.</p><span data-save-slot></span></div>
@@ -708,7 +708,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
       <div class="gorditos-ad">
         <div class="gorditos-ad-inner">
           <div class="gorditos-img-col">
-            <img src="https://raw.githubusercontent.com/seniorhelper/cabaretebeachdominicanrepublic.com/main/images/gorditos-fresh-mex-cabarete.png" alt="Gordito's Fresh Mex, Cabarete (sponsor)" width="1024" height="1536" loading="lazy"/>
+            <img src="/images/gorditos-fresh-mex-cabarete.webp" alt="Gordito's Fresh Mex, Cabarete (sponsor)" width="1024" height="1536" loading="lazy"/>
           </div>
           <div class="gorditos-left">
             <div class="gorditos-toprow">
@@ -740,7 +740,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
     <span data-save-slot></span></div>
   </div>
 
-  <section class="egx" aria-label="Check Cabarete hotel prices for your dates">
+  <section id="hotel-search" class="egx" aria-label="Check Cabarete hotel prices for your dates">
   <h2>Check Cabarete hotel prices for your dates</h2>
   <p>Search Cabarete, Sosúa or Puerto Plata to compare current rates and availability, from kite-beach guesthouses to beachfront hotels.</p>
   <div class="eg-widget" data-widget="search" data-program="us-expedia" data-lobs="stays" data-network="pz" data-camref="1100l5QSrc" data-pubref="cab-hotels"></div>
@@ -787,8 +787,8 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
     <div class="container">
       <div class="section-label">❓ Frequently Asked Questions</div>
       <h2>Cabarete Beach FAQ</h2>
-      <p class="section-intro">Common questions before a Cabarete trip. Facts checked December 20, 2026.</p>
-      <div class="faq-list" id="faq-list"><div class="faq-item" id="faq-0"><button class="faq-question" onclick="toggleFaq(0)" aria-expanded="false">What is Cabarete Beach known for?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">Wind sports and an easygoing beach-town scene. Afternoon trade winds make it one of the Caribbean's best-known kitesurfing and windsurfing spots, and nearby Playa Encuentro is the area's surf beach.</div></div></div><div class="faq-item" id="faq-1"><button class="faq-question" onclick="toggleFaq(1)" aria-expanded="false">How far is Cabarete from Puerto Plata airport?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">Gregorio Luperón International Airport (POP) is about 20 to 30 minutes away by road. Agree a taxi fare before you get in, or book a transfer. Santo Domingo is roughly 3 to 4 hours' drive.</div></div></div><div class="faq-item" id="faq-2"><button class="faq-question" onclick="toggleFaq(2)" aria-expanded="false">When is the best time to visit Cabarete?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">December to April for the best overall weather and winter surf; June to August for the strongest wind. October and November are the rainiest months, and hurricane season runs June 1 to November 30.</div></div></div><div class="faq-item" id="faq-3"><button class="faq-question" onclick="toggleFaq(3)" aria-expanded="false">Can you swim at Cabarete Beach?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">Yes. The reef breaks up the ocean swell, but the water inside is often choppy and the afternoon fills with kites. Swim in the morning, stay away from riders' launch zones and watch for rip currents.</div></div></div><div class="faq-item" id="faq-4"><button class="faq-question" onclick="toggleFaq(4)" aria-expanded="false">Is Cabarete safe for tourists?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">The U.S. State Department rates the whole Dominican Republic Level 2, Exercise Increased Caution, because of crime. Normal precautions apply: watch valuables, use known taxis at night and avoid empty beaches after dark. Read our full safety guide.</div></div></div><div class="faq-item" id="faq-5"><button class="faq-question" onclick="toggleFaq(5)" aria-expanded="false">Do I need to kitesurf to enjoy Cabarete?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">No. Many visitors come for the beach, surfing lessons at Encuentro, the El Choco caves, Sosúa Bay snorkeling and the restaurants.</div></div></div><div class="faq-item" id="faq-6"><button class="faq-question" onclick="toggleFaq(6)" aria-expanded="false">What documents do I need to enter the Dominican Republic?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">A valid passport, a return ticket and the free e-Ticket entry form from the Dominican immigration service. The US$20 departure tax is included in airline fares. Rules change, so check the official entry page before you fly.</div></div></div><div class="faq-item" id="faq-7"><button class="faq-question" onclick="toggleFaq(7)" aria-expanded="false">How many days should I spend in Cabarete?<span class="faq-icon">+</span></button><div class="faq-answer"><div class="faq-answer-inner">For a kite or surf trip, a week gives you a better chance of good wind or swell. For a general beach holiday, three or four days covers the beach, a cave trip and a day in Sosúa.</div></div></div></div>
+      <p class="section-intro">Common questions before a Cabarete trip. Facts checked December 22, 2026.</p>
+      <div class="faq-list" id="faq-list"><details class="faq-item"><summary class="faq-question">What is Cabarete Beach known for?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Wind sports and an easygoing beach-town scene. Afternoon trade winds make it one of the Caribbean's best-known kitesurfing and windsurfing spots, and nearby Playa Encuentro is the area's surf beach.</div></div></details><details class="faq-item"><summary class="faq-question">How far is Cabarete from Puerto Plata airport?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Gregorio Luperón International Airport (POP) is about 20 to 30 minutes away by road. Agree a taxi fare before you get in, or book a transfer. Santo Domingo is roughly 3 to 4 hours' drive.</div></div></details><details class="faq-item"><summary class="faq-question">When is the best time to visit Cabarete?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">December to April for the best overall weather and winter surf; June to August for the strongest wind. October and November are the rainiest months, and hurricane season runs June 1 to November 30.</div></div></details><details class="faq-item"><summary class="faq-question">Can you swim at Cabarete Beach?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">Yes. The reef breaks up the ocean swell, but the water inside is often choppy and the afternoon fills with kites. Swim in the morning, stay away from riders' launch zones and watch for rip currents.</div></div></details><details class="faq-item"><summary class="faq-question">Is Cabarete safe for tourists?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">The U.S. State Department rates the whole Dominican Republic Level 2, Exercise Increased Caution, because of crime. Normal precautions apply: watch valuables, use known taxis at night and avoid empty beaches after dark. Read our full safety guide.</div></div></details><details class="faq-item"><summary class="faq-question">Do I need to kitesurf to enjoy Cabarete?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">No. Many visitors come for the beach, surfing lessons at Encuentro, the El Choco caves, Sosúa Bay snorkeling and the restaurants.</div></div></details><details class="faq-item"><summary class="faq-question">What documents do I need to enter the Dominican Republic?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">A valid passport, a return ticket and the free e-Ticket entry form from the Dominican immigration service. The departure tax is included in airline fares: it rose to US$30 under <a href="https://www.pwc.com/ia/es/publicaciones/Noticias-Tax-Legal/Tax-and-legal-2026/modificaciones-Ley-30-26.pdf" rel="noopener">Law 30-26 of June 2026</a>, although the <a href="https://www.godominicanrepublic.com/travel/entry-requirements" rel="noopener">official entry page</a> still shows US$20. Rules change, so check before you fly.</div></div></details><details class="faq-item"><summary class="faq-question">How many days should I spend in Cabarete?<span class="faq-icon" aria-hidden="true">+</span></summary><div class="faq-answer"><div class="faq-answer-inner">For a kite or surf trip, a week gives you a better chance of good wind or swell. For a general beach holiday, three or four days covers the beach, a cave trip and a day in Sosúa.</div></div></details></div>
     </div>
   </section>
 
@@ -805,6 +805,9 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
           <li><a href="/">Home</a></li>
           <li><a href="/things-to-do-cabarete/">Things To Do</a></li>
           <li><a href="/sosua-day-trip-from-cabarete/">Sosúa Day Trip</a></li>
+          <li><a href="/where-to-stay-in-cabarete/">Where to Stay</a></li>
+          <li><a href="/puerto-plata-santiago-airport-to-cabarete/">Airport to Cabarete</a></li>
+          <li><a href="/es/que-hacer-en-cabarete/" lang="es" hreflang="es">Qué hacer en Cabarete</a></li>
           <li><a href="/kite-beach-cabarete/">Kite Beach</a></li><li><a href="/surfing-cabarete-playa-encuentro/">Surfing</a></li><li><a href="/cabarete-deals/">Featured partners (paid)</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -832,10 +835,10 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
       <p>© 2026 CabareteBeachDominicanRepublic.com — All rights reserved.</p>
       <p class="powered-by">🌴 Powered by <a href="https://www.eyetoad.com" target="_blank" rel="noopener nofollow">Eye To Ad Media</a> &nbsp;·&nbsp; Digital Marketing &amp; SEO</p>
     </div>
-  <div style="text-align:center;padding:12px"><a href="/sitemap.html">HTML Sitemap</a> · <a href="/sitemap.xml">XML Sitemap</a> · Powered by <a rel="nofollow" href="https://www.eyetoad.com/">Eye To Ad Media</a></div></footer>
+  <div style="text-align:center;padding:12px"><a href="/sitemap/">HTML Sitemap</a> · <a href="/sitemap.xml">XML Sitemap</a> · Powered by <a rel="nofollow" href="https://www.eyetoad.com/">Eye To Ad Media</a></div></footer>
 
   <script type="application/ld+json">
-  {
+{
  "@context": "https://schema.org",
  "@graph": [
   {
@@ -847,8 +850,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
    "publisher": {
     "@type": "Organization",
     "name": "Eye To Ad Media",
-    "url": "https://www.eyetoad.com",
-    "email": ""
+    "url": "https://www.eyetoad.com"
    }
   },
   {
@@ -875,7 +877,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
    "isPartOf": {
     "@id": "https://cabaretebeachdominicanrepublic.com/#website"
    },
-   "dateModified": "2026-12-20"
+   "dateModified": "2026-12-22"
   },
   {
    "@type": "Organization",
@@ -893,10 +895,80 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
      "item": "https://cabaretebeachdominicanrepublic.com/"
     }
    ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://cabaretebeachdominicanrepublic.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Cabarete Beach known for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Wind sports and an easygoing beach-town scene. Afternoon trade winds make it one of the Caribbean's best-known kitesurfing and windsurfing spots, and nearby Playa Encuentro is the area's surf beach."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How far is Cabarete from Puerto Plata airport?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Gregorio Luperón International Airport (POP) is about 20 to 30 minutes away by road. Agree a taxi fare before you get in, or book a transfer. Santo Domingo is roughly 3 to 4 hours' drive."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When is the best time to visit Cabarete?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "December to April for the best overall weather and winter surf; June to August for the strongest wind. October and November are the rainiest months, and hurricane season runs June 1 to November 30."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you swim at Cabarete Beach?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The reef breaks up the ocean swell, but the water inside is often choppy and the afternoon fills with kites. Swim in the morning, stay away from riders' launch zones and watch for rip currents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Cabarete safe for tourists?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The U.S. State Department rates the whole Dominican Republic Level 2, Exercise Increased Caution, because of crime. Normal precautions apply: watch valuables, use known taxis at night and avoid empty beaches after dark. Read our full safety guide."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to kitesurf to enjoy Cabarete?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Many visitors come for the beach, surfing lessons at Encuentro, the El Choco caves, Sosúa Bay snorkeling and the restaurants."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What documents do I need to enter the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A valid passport, a return ticket and the free e-Ticket entry form from the Dominican immigration service. The departure tax is included in airline fares: it rose to US$30 under Law 30-26 of June 2026, although the official entry page still shows US$20. Rules change, so check before you fly."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many days should I spend in Cabarete?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a kite or surf trip, a week gives you a better chance of good wind or swell. For a general beach holiday, three or four days covers the beach, a cave trip and a day in Sosúa."
+     }
+    }
+   ]
   }
  ]
 }
-  </script>
+</script>
 
   <script>
     let currentLang = 'en';
@@ -918,10 +990,10 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
     ============================================= */
     const plans = {
       adrenaline: { en: { title: "🪁 Wind and waves", items: ["Mornings: surf Playa Encuentro early, before the trade winds (take a lesson if you are new)","Afternoons: kitesurf lessons or riding at Kite Beach once the wind fills in","Windless day: guided swim in the El Choco caves","Flat and calm day: snorkel or dive trip in Sosúa Bay","Plan spare days: wind and swell are never guaranteed"] } },
-      foodie: { en: { title: "🍽️ Eat your way along the beach", items: ["Breakfast at a beachfront café while the bay is still calm","Lunch on the sand in the centre of town","Grilled fish or seafood paella for dinner","One special night at an oceanfront restaurant","Ask your hotel which places are open that season"] } },
+      foodie: { en: { title: "🍽️ Eat your way along the beach", items: ["Breakfast at a beachfront café while the bay is still calm","Lunch on the sand in the center of town","Grilled fish or seafood paella for dinner","One special night at an oceanfront restaurant","Ask your hotel which places are open that season"] } },
       wellness: { en: { title: "🧘 Slow and restorative", items: ["Morning walk from the town beach toward Kite Beach","Yoga class before the heat of the day","Afternoon in the shade watching the kites","A cave swim in El Choco National Park","Early dinner, early night"] } },
       family: { en: { title: "👨‍👩‍👧 With kids", items: ["Swim in the morning, when the water is calmest","Keep children well back from kite lines on the sand","Guided cave visit in El Choco","Calmer swimming and snorkeling in Sosúa Bay","Strong sun: hats, shade and plenty of water"] } },
-      nightlife: { en: { title: "🌙 Evenings out", items: ["Sunset drinks on the beachfront","Dinner in the centre of town","Ask locally which bars have Latin music that night","Walk back along the lit beachfront or take a known taxi","Keep valuables to a minimum"] } },
+      nightlife: { en: { title: "🌙 Evenings out", items: ["Sunset drinks on the beachfront","Dinner in the center of town","Ask locally which bars have Latin music that night","Walk back along the lit beachfront or take a known taxi","Keep valuables to a minimum"] } },
       digital: { en: { title: "💻 Working remotely", items: ["Book a stay with a stated internet speed and a backup","Work mornings, ride or surf in the afternoon wind","Look for monthly rates outside high season (December to April)","Pick a base within walking distance of the beach and cafés","Bring a power bank for outages"] } }
     };
 
