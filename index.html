@@ -58,7 +58,7 @@
     .lang-bar { background: var(--ocean-deep); text-align: right; padding: 6px 24px; font-size: 12px; color: rgba(255,255,255,0.7); }
     .lang-toggle { display: inline-flex; border: 1px solid rgba(255,255,255,0.3); border-radius: 20px; overflow: hidden; margin-left: 12px; }
     .lang-toggle button { background: transparent; border: none; color: rgba(255,255,255,0.6); padding: 3px 10px; font-size: 11px; font-family: 'DM Sans', sans-serif; cursor: pointer; transition: all 0.2s; font-weight: 500; letter-spacing: 0.5px; }
-    .lang-toggle button.active { background: var(--ocean-bright); color: var(--white); }
+    .lang-toggle button.active { background: #00819b; color: var(--white); }
     header { background: var(--white); height: var(--header-h); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; box-shadow: 0 2px 16px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 1000; border-bottom: 3px solid var(--ocean-bright); }
     .header-logo { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
     .header-logo img { height: 122px; width: auto; max-width: 480px; object-fit: contain; object-position: left center; display: block; }
@@ -98,9 +98,9 @@
     .quick-answer a{color:#005f73}
     section { padding: 72px 24px; }
     .container { max-width: 1100px; margin: 0 auto; }
-    .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--ocean-bright); margin-bottom: 10px; }
+    .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: #007086; margin-bottom: 10px; }
     h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 3.5vw, 2.8rem); font-weight: 900; color: var(--ocean-deep); line-height: 1.2; margin-bottom: 16px; }
-    .section-intro { font-size: 1.05rem; color: var(--text-light); line-height: 1.75; max-width: 680px; margin-bottom: 48px; }
+    .section-intro { font-size: 1.05rem; color: #59687c; line-height: 1.75; max-width: 680px; margin-bottom: 48px; }
     .gorditos-ad-wrap { margin: 0 auto 0; max-width: 1100px; padding: 0 24px; }
     .gorditos-ad { position: relative; border-radius: 16px; overflow: hidden; background: linear-gradient(135deg, #0a1a0a 0%, #0f2a10 50%, #1a0a05 100%); animation: gordNeonPulse 3.5s ease-in-out infinite; }
     @keyframes gordNeonPulse { 0%,100% { box-shadow: 0 0 0 2px rgba(57,255,20,0.4), 0 16px 48px rgba(0,0,0,0.5); } 50% { box-shadow: 0 0 0 3px rgba(57,255,20,0.85), 0 20px 60px rgba(57,255,20,0.2); } }
@@ -252,7 +252,7 @@
     .kite-stat-row { display: flex; align-items: center; gap: 16px; padding: 16px 20px; background: var(--ocean-light); border-radius: 10px; border-left: 4px solid var(--ocean-mid); }
     .kite-stat-row .kstat-icon { font-size: 24px; }
     .kite-stat-row strong { display: block; font-size: 1.05rem; color: var(--ocean-deep); }
-    .kite-stat-row span { font-size: 13px; color: var(--text-light); }
+    .kite-stat-row span { font-size: 13px; color: #5a697e; }
     .kite-img { border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-lg); position: relative; }
     .kite-img img { width: 100%; height: 460px; object-fit: cover; display: block; }
     .kite-season-bars { margin-top: 28px; }
@@ -325,10 +325,10 @@
     .footer-col ul li a:hover { color: var(--ocean-bright); }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 24px; text-align: center; font-size: 12px; max-width: 1100px; margin: 0 auto; }
     .footer-bottom a { color: var(--ocean-bright); text-decoration: none; }
-    .powered-by { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 12px; color: rgba(255,255,255,0.35); }
+    .powered-by { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 12px; color: #7b7d82; }
     .powered-by a { color: var(--sand-dark); font-weight: 600; text-decoration: none; }
     .powered-by a:hover { color: var(--ocean-bright); }
-    .dr-flag-accent { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: rgba(255,255,255,0.55); }
+    .dr-flag-accent { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: #92acc3; }
     .wave-divider { line-height: 0; overflow: hidden; }
     .wave-divider svg { display: block; width: 100%; }
     html, body { max-width: 100%; overflow-x: hidden; }
@@ -410,6 +410,11 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
 <!-- savelist v1.0.0 -->
 <link rel="stylesheet" href="/assets/savelist/savelist.min.css?v=1.0.0">
 <script defer src="/assets/savelist/savelist.min.js?v=1.0.0" data-site-name="Cabarete Beach Guide" data-mode="trip" data-accent="#0b6e8a"></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
 </head>
 <body>
 
@@ -431,7 +436,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
       
       <a href="/cabarete-beaches/">Beaches</a>
       <a href="/cabarete-restaurants-nightlife/">Dining & Nightlife</a>
-      <div class="nav-more"><button type="button" class="nav-more-btn" aria-expanded="false" aria-controls="navMenu" aria-haspopup="true"><span class="nm-d">More ▾</span><span class="nm-m" aria-hidden="true">☰ Menu</span></button><div class="nav-menu" id="navMenu"><div class="nav-menu-primary"><a href="/">Home</a><a href="/things-to-do-cabarete/">Things To Do</a><a href="/cabarete-beaches/">Beaches</a><a href="/cabarete-restaurants-nightlife/">Dining &amp; Nightlife</a><a href="/best-time-to-visit-cabarete/">Best Time to Visit</a></div>
+      <div class="nav-more"><button type="button" class="nav-more-btn" aria-expanded="false" aria-controls="navMenu" aria-haspopup="true" aria-label="More menu"><span class="nm-d">More ▾</span><span class="nm-m" aria-hidden="true">☰ Menu</span></button><div class="nav-menu" id="navMenu"><div class="nav-menu-primary"><a href="/">Home</a><a href="/things-to-do-cabarete/">Things To Do</a><a href="/cabarete-beaches/">Beaches</a><a href="/cabarete-restaurants-nightlife/">Dining &amp; Nightlife</a><a href="/best-time-to-visit-cabarete/">Best Time to Visit</a></div>
         <a href="/kite-beach-cabarete/">Kite Beach</a>
         <a href="/surfing-cabarete-playa-encuentro/">Surfing & Playa Encuentro</a>
         <a href="/el-choco-national-park-cabarete/">El Choco & Caves</a>
@@ -689,10 +694,10 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
           <h2>Where to stay in Cabarete</h2>
           <p class="section-intro" style="margin-bottom:28px;">Our <a href="/where-to-stay-in-cabarete/">where to stay guide</a> compares the areas. Stay in the center for restaurants and nightlife on your doorstep, at Kite Beach if you are here to ride, or on the edges of town for quiet. These hotels were taking bookings in 2026.</p>
           <div style="display:flex;flex-direction:column;gap:16px;">
-            <div data-save data-save-id="natura-cabana" data-save-name="Natura Cabana Boutique Hotel &amp; Spa" data-save-area="Cabarete" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🌿 Natura Cabana Boutique Hotel &amp; Spa</strong><p style="font-size:0.88rem;color:var(--text-light);margin:0;">A boutique hotel with a spa and yoga classes, set in tropical gardens.</p><span data-save-slot></span></div>
-            <div data-save data-save-id="agualina-kite-resort" data-save-name="Agualina Kite Resort" data-save-area="Kite Beach" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🪁 Agualina Kite Resort</strong><p style="font-size:0.88rem;color:var(--text-light);margin:0;">A kite-focused resort on Kite Beach, convenient if lessons are the point of your trip.</p><span data-save-slot></span></div>
-            <div data-save data-save-id="ultravioleta-residences" data-save-name="Ultravioleta Boutique Residences" data-save-area="Cabarete" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🌊 Ultravioleta Boutique Residences</strong><p style="font-size:0.88rem;color:var(--text-light);margin:0;">Modern boutique apartments, suited to couples and longer stays.</p><span data-save-slot></span></div>
-            <div data-save data-save-id="velero-beach-resort" data-save-name="Velero Beach Resort" data-save-area="Cabarete" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🏖️ Velero Beach Resort</strong><p style="font-size:0.88rem;color:var(--text-light);margin:0;">A beachfront resort with its own stretch of sand.</p><span data-save-slot></span></div>
+            <div data-save data-save-id="natura-cabana" data-save-name="Natura Cabana Boutique Hotel &amp; Spa" data-save-area="Cabarete" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🌿 Natura Cabana Boutique Hotel &amp; Spa</strong><p style="font-size:0.88rem;color:#5a697e;margin:0;">A boutique hotel with a spa and yoga classes, set in tropical gardens.</p><span data-save-slot></span></div>
+            <div data-save data-save-id="agualina-kite-resort" data-save-name="Agualina Kite Resort" data-save-area="Kite Beach" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🪁 Agualina Kite Resort</strong><p style="font-size:0.88rem;color:#5a697e;margin:0;">A kite-focused resort on Kite Beach, convenient if lessons are the point of your trip.</p><span data-save-slot></span></div>
+            <div data-save data-save-id="ultravioleta-residences" data-save-name="Ultravioleta Boutique Residences" data-save-area="Cabarete" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🌊 Ultravioleta Boutique Residences</strong><p style="font-size:0.88rem;color:#5a697e;margin:0;">Modern boutique apartments, suited to couples and longer stays.</p><span data-save-slot></span></div>
+            <div data-save data-save-id="velero-beach-resort" data-save-name="Velero Beach Resort" data-save-area="Cabarete" data-save-type="place" data-save-url="/#eat-stay" style="padding:20px;background:var(--ocean-light);border-radius:var(--radius);border-left:4px solid var(--ocean-mid);"><strong style="color:var(--ocean-deep);display:block;margin-bottom:4px;">🏖️ Velero Beach Resort</strong><p style="font-size:0.88rem;color:#5a697e;margin:0;">A beachfront resort with its own stretch of sand.</p><span data-save-slot></span></div>
             
           </div>
         </div>
@@ -777,7 +782,7 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
       <p class="section-intro">Cabarete is a genuine year-round destination, but each season has its distinct character.</p>
       <div class="season-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
         <div style="background:white;border-radius:var(--radius);padding:28px;border-top:4px solid var(--ocean-mid);box-shadow:var(--shadow);"><div style="font-size:28px;margin-bottom:12px;">❄️</div><h4 style="font-family:'Playfair Display',serif;color:var(--ocean-deep);margin-bottom:8px;">December – April</h4><p style="font-size:0.88rem;color:var(--text-light);line-height:1.6;margin-bottom:12px;">High season. Warm, drier days and the winter surf season at Encuentro. Busiest and priciest, so book early.</p><span style="font-size:12px;font-weight:700;color:var(--ocean-mid);text-transform:uppercase;letter-spacing:1px;">Best: All-around travel</span></div>
-        <div style="background:white;border-radius:var(--radius);padding:28px;border-top:4px solid var(--coral);box-shadow:var(--shadow);"><div style="font-size:28px;margin-bottom:12px;">☀️</div><h4 style="font-family:'Playfair Display',serif;color:var(--ocean-deep);margin-bottom:8px;">May – August</h4><p style="font-size:0.88rem;color:var(--text-light);line-height:1.6;margin-bottom:12px;">The windiest stretch, especially June to August. Hot, and inside the hurricane season (from June 1).</p><span style="font-size:12px;font-weight:700;color:var(--coral);text-transform:uppercase;letter-spacing:1px;">Best: Kitesurfers</span></div>
+        <div style="background:white;border-radius:var(--radius);padding:28px;border-top:4px solid var(--coral);box-shadow:var(--shadow);"><div style="font-size:28px;margin-bottom:12px;">☀️</div><h4 style="font-family:'Playfair Display',serif;color:var(--ocean-deep);margin-bottom:8px;">May – August</h4><p style="font-size:0.88rem;color:var(--text-light);line-height:1.6;margin-bottom:12px;">The windiest stretch, especially June to August. Hot, and inside the hurricane season (from June 1).</p><span style="font-size:12px;font-weight:700;color:#cd4a28;text-transform:uppercase;letter-spacing:1px;">Best: Kitesurfers</span></div>
         <div style="background:white;border-radius:var(--radius);padding:28px;border-top:4px solid var(--palm-green);box-shadow:var(--shadow);"><div style="font-size:28px;margin-bottom:12px;">🍃</div><h4 style="font-family:'Playfair Display',serif;color:var(--ocean-deep);margin-bottom:8px;">September – November</h4><p style="font-size:0.88rem;color:var(--text-light);line-height:1.6;margin-bottom:12px;">Quietest and cheapest, but October and November are the rainiest months and the wind is lightest. Hurricane season ends November 30.</p><span style="font-size:12px;font-weight:700;color:var(--palm-green);text-transform:uppercase;letter-spacing:1px;">Best: Flexible budget travelers</span></div>
       </div>
     </div>
@@ -835,7 +840,8 @@ header.site .cab-burger{border-color:rgba(6,50,63,.45);color:#06323f}
       <p>© 2026 CabareteBeachDominicanRepublic.com — All rights reserved.</p>
       <p class="powered-by">🌴 Powered by <a href="https://www.eyetoad.com" target="_blank" rel="noopener nofollow">Eye To Ad Media</a> &nbsp;·&nbsp; Digital Marketing &amp; SEO</p>
     </div>
-  <div style="text-align:center;padding:12px"><a style="color:#caf0f8" href="/sitemap/">HTML Sitemap</a> · <a style="color:#caf0f8" href="/sitemap.xml">XML Sitemap</a></div></footer>
+  <div style="text-align:center;padding:12px"><a style="color:#caf0f8" href="/sitemap/">HTML Sitemap</a> · <a style="color:#caf0f8" href="/sitemap.xml">XML Sitemap</a></div><div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
+</footer>
 
   <script type="application/ld+json">
 {

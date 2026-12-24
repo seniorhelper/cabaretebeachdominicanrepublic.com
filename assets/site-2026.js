@@ -1,5 +1,5 @@
 (()=>{const b=document.querySelector('.kitebtn'),p=document.querySelector('.kitepanel');if(b&&p)b.onclick=()=>p.classList.toggle('open');})();
-/* lead form + email: FormSubmit AJAX, address assembled at runtime */
+/* lead form + email: sends to our own lead server */
 (function(){
 var ES={wait:'Dale un momento al formulario y vuelve a enviarlo.',req:'Completa los campos obligatorios.',go:'Enviando…',ok:'Enviado. Te responderemos en breve.',err:'No se pudo enviar. Llama al 1-800-481-8638.'},EN={wait:'Give the form a moment, then send again.',req:'Please fill in the required fields.',go:'Sending…',ok:"Sent. We'll get back to you shortly.",err:'That did not go through. Please call 1-800-481-8638.'};
 function M(k){return ((document.documentElement.lang||'').indexOf('es')===0?ES:EN)[k];}
@@ -14,7 +14,7 @@ var hp=f.querySelector('[name="_honey"]'),h2=f.querySelector('[name="company_web
 if(Date.now()-t0<3500){say(M('wait'));return;}
 var rq=f.querySelectorAll('[required]');for(var n=0;n<rq.length;n++){var r=rq[n];if((r.type==='checkbox'&&!r.checked)||!String(r.value||'').trim()){say(M('req'));r.focus();return;}}
 var b=f.querySelector('[type="submit"]');if(b)b.disabled=true;say(M('go'));
-fetch('https://formsubmit.co/ajax/'+addr(f),{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
+fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
 .then(function(r){if(!r.ok)throw 0;return r.json();})
 .then(function(d){if(d&&String(d.success)==='false')throw 0;say(M('ok'));f.reset();})
 .catch(function(){say(M('err'));})
